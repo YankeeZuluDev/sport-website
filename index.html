@@ -9,14 +9,50 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
   <title>Sportware</title>
 </head>
 
 <body>
-  <!-- Header -->
-  <section id="header">
-    <div class="">
-      <div class="container"></div>
+  <!-- Navbar -->
+  <section id="navbar">
+    <div class="navbar bg-foreground w-full text-background">
+      <div class="container">
+        <!-- Navbar content -->
+        <div class="flex justify-between">
+          
+          <!-- Левая часть -->
+          <div class="flex items-center">
+            <!-- Logo & text -->
+            <div style="margin-right: 72px;" class="flex items-center gap-2">
+              <img src="./assets/images/logo.svg" width="32px" height="32px" alt="Логотип бренда">
+              <p class="trim-logo-text uppercase text-lg font-bebas">Sportware</p>
+            </div>
+            <!-- Navigation -->
+            <nav>
+              <ul style="min-height: 80px; margin-right: 20px;" class="flex items-center gap-5 font-medium">
+                <li><a href="">Drop <span class="text-primary">#26</span></a></li>
+                <li><a href="">For men</a></li>
+                <li><a href="">For women</a></li>
+                <li><a href="">Catalogue</a></li>
+              </ul>
+            </nav>
+            <!-- Search bar -->
+            <form style="width: 344px;" class="search flex items-center gap-2 bg-background  rounded-full">
+              <img src="./assets/images/search.svg" width="16px" height="16px" alt="Иконка поиска">
+              <input name="search" type="search" placeholder="Search">
+            </form>
+          </div>
+
+          <!-- Правая часть -->
+          <div class="flex items-center gap-5">
+            <a href="" class="font-medium">Sign in</a>
+            <img src="./assets/images/heart.svg" width="24px" height="24px" alt="Иконка избранных товаров">
+            <img src="./assets/images/shopping-cart.svg" width="24px" height="24px" alt="Иконка избранных товаров">
+          </div>
+
+        </div>
+      </div>
     </div>
   </section>
   <main>
