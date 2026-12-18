@@ -1,0 +1,24 @@
+/* Классические ресеты */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+.container {
+  width: min(1440px, 80%);
+  margin: 0 auto;
+  padding-block: 6rem;
+}
