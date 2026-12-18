@@ -1,3 +1,17 @@
+/* Переменные */
+:root {
+  --font-roboto: "Roboto", Arial, sans-serif;
+  --font-bebas: "Bebas Neue", Arial, sans-serif;
+  --color-primary: #D10E1E;
+  --color-secondary: #115BEE;
+  --color-background: #FAFAFA;
+  --color-foreground: #000000;
+  --color-premium: #EEA411;
+  
+  /* Базовый токен для размеров и отступов и т.д. */
+  --spacing: 0.25rem; 
+}
+
 /* Классические ресеты */
 * {
   margin: 0;
@@ -17,6 +31,16 @@ select {
   font: inherit;
 }
 
+/* Общее */
+.body {
+  font-family: var(--font-roboto);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Элементы */
+
+/* Классы */
 .container {
   width: min(1440px, 80%);
   margin: 0 auto;
