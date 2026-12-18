@@ -16,25 +16,25 @@
 <body>
   <!-- Navbar -->
   <section id="navbar">
-    <div class="navbar bg-foreground w-full text-background">
+    <div style="z-index: 1;" class="navbar fixed bg-foreground w-full text-background select-none">
       <div class="container">
         <!-- Navbar content -->
         <div class="flex justify-between">
-          
+
           <!-- Левая часть -->
           <div class="flex items-center">
             <!-- Logo & text -->
-            <div style="margin-right: 72px;" class="flex items-center gap-2">
+            <a href="/" style="margin-right: 72px;" class="flex items-center gap-2">
               <img src="./assets/images/logo.svg" width="32px" height="32px" alt="Логотип бренда">
-              <p class="trim-logo-text uppercase text-lg font-bebas">Sportware</p>
-            </div>
+              <p class="trim-logo-text uppercase text-lg font-bebas select-none">Sportware</p>
+            </a>
             <!-- Navigation -->
             <nav>
               <ul style="min-height: 80px; margin-right: 20px;" class="flex items-center gap-5 font-medium">
-                <li><a href="">Drop <span class="text-primary">#26</span></a></li>
-                <li><a href="">For men</a></li>
-                <li><a href="">For women</a></li>
-                <li><a href="">Catalogue</a></li>
+                <li><a href="" class="nav-link">Drop <span class="text-primary">#26</span></a></li>
+                <li><a href="" class="nav-link">For men</a></li>
+                <li><a href="" class="nav-link">For women</a></li>
+                <li><a href="" class="nav-link">Catalogue</a></li>
               </ul>
             </nav>
             <!-- Search bar -->
@@ -56,7 +56,28 @@
     </div>
   </section>
   <main>
-    <section id="hero"></section>
+    <section id="hero">
+      <div class="hero relative h-screen w-full bg-foreground">
+
+        <!-- Image -->
+        <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="right: 0; top: 0;" class="absolute w-half h-full select-none" alt="Картинка кросовка">
+
+        <!-- Overlay with text -->
+        <div class="relative h-full text-background container flex items-center select-none">
+          <div>
+            <div style="margin-bottom: 32px;" class="flex gap-4">
+              <p style="display: inline; letter-spacing: 15%;" class="uppercase">New drop</p>
+              <p style="display: inline; letter-spacing: 15%;" class="uppercase"><span class="text-primary">June</span> 4th</p>
+            </div>
+            <h1 style="margin-bottom: 72px; max-width: 430px" class="uppercase text-2xl font-bebas">Push <span class="text-primary">beyond</span> your limits, <span class="text-primary">no</span> excuses</h1>
+            
+            <!-- TODO: шеврон вместо стрелки -->
+            <a href="" style="letter-spacing: 5%;" class="btn uppercase text-md font-medium">Preorder now -></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
   </main>
 </body>
 
