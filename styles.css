@@ -55,14 +55,6 @@ h6 {
   font-weight: 400;
 }
 
-/* Элементы */
-body {
-  font-family: var(--font-roboto);
-  background-color: var(--color-background);
-  color: var(--color-foreground);
-  line-height: 1;
-}
-
 a {
   color: inherit;
   text-decoration: none;
@@ -73,6 +65,14 @@ ol {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+/* Элементы */
+body {
+  font-family: var(--font-roboto);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  line-height: 1;
 }
 
 /* Utility-классы чтобы было легко все делать как tailwind */
@@ -120,6 +120,30 @@ ol {
 
 .flex-col {
   flex-direction: column;
+}
+
+.grid {
+  display: grid;
+}
+
+.grid-cols-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.gap-1 {
+  gap: calc(var(--spacing) * 1);
 }
 
 .gap-2 {
@@ -250,6 +274,10 @@ ol {
   border-radius: 999px;
 }
 
+.rounded-md {
+  border-radius: calc(var(--spacing) * 1.5);
+}
+
 /* Position */
 .fixed {
   position: fixed;
@@ -263,6 +291,11 @@ ol {
   position: absolute;
 }
 
+/* Text decoration */
+.underline {
+  text-decoration-line: underline;
+}
+
 /* Выбор текста */
 .select-none {
   user-select: none;
@@ -273,6 +306,7 @@ ol {
   -ms-user-select: none;
   user-select: none;
 }
+
 
 /* Классы */
 .container {
@@ -347,8 +381,6 @@ ol {
     }
   }
 }
-
-.hero {}
 
 .btn {
   padding-inline: calc(var(--spacing) * 6);
