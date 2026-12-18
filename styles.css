@@ -9,6 +9,8 @@
   --color-premium: #EEA411;
   --color-outline: #D9D9D9;
   --color-neutral: #7D7D7D;
+  --color-neutral-light: #EEEEEE;
+  --color-neutral-dark: #777777;
 
   /* Базовый токен для размеров и отступов и т.д. */
   --spacing: 0.25rem;
@@ -205,6 +207,10 @@ body {
   background-color: var(--color-foreground);
 }
 
+.bg-neutral-light {
+  background-color: var(--color-neutral-light);
+}
+
 /* Text color */
 .text-background {
   color: var(--color-background);
@@ -217,6 +223,11 @@ body {
 .text-primary {
   color: var(--color-primary);
 }
+
+.text-neutral-dark {
+  color: var(--color-neutral-dark);
+}
+
 
 /* Fonts */
 .font-roboto {
@@ -291,9 +302,13 @@ body {
   position: absolute;
 }
 
-/* Text decoration */
+/* Другие */
 .underline {
   text-decoration-line: underline;
+}
+
+.cursor-pointer {
+  cursor: pointer;
 }
 
 /* Выбор текста */
@@ -394,6 +409,7 @@ body {
   &:hover {
     background-color: var(--color-background);
     color: var(--color-primary);
+    filter: drop-shadow(0px 0px 8px var(--color-background));
   }
 }
 
