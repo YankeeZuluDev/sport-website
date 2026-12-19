@@ -26,20 +26,20 @@
             <!-- Logo & text -->
             <a href="/" style="margin-right: 72px;" class="flex items-center gap-2">
               <img src="./assets/images/logo.svg" width="32px" height="32px" alt="Логотип бренда">
-              <p class="trim-logo-text uppercase text-lg font-bebas select-none">Sportware</p>
+              <p class="trim-logo-text uppercase text-lg font-bebas select-none lg-hidden">Sportware</p>
             </a>
             <!-- Navigation -->
             <nav>
               <ul style="min-height: 80px; margin-right: 20px;" class="flex items-center gap-5 font-medium">
-                <li><a href="" class="nav-link">Drop <span class="text-primary">#26</span></a></li>
-                <li><a href="" class="nav-link">For men</a></li>
-                <li><a href="" class="nav-link">For women</a></li>
-                <li><a href="" class="nav-link">Catalogue</a></li>
-                <li><a href="" class="nav-link">Shipping</a></li>
+                <li class="lg-hidden"><a href="" class="nav-link">Drop <span class="text-primary">#26</span></a></li>
+                <li class="lg-hidden"><a href="" class="nav-link">For men</a></li>
+                <li class="lg-hidden"><a href="" class="nav-link">For women</a></li>
+                <li class="lg-hidden"><a href="" class="nav-link">Catalogue</a></li>
+                <li class="lg-hidden"><a href="" class="nav-link">Shipping</a></li>
               </ul>
             </nav>
             <!-- Search bar -->
-            <form style="width: 344px;" class="search flex items-center gap-2 bg-background  rounded-full">
+            <form style="width: 344px;" class="search flex items-center gap-2 bg-background rounded-full xl-hidden">
               <img src="./assets/images/search.svg" width="16px" height="16px" alt="Иконка поиска">
               <input name="search" type="search" placeholder="Search">
             </form>
@@ -63,7 +63,11 @@
 
         <!-- Image -->
         <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="right: 0; top: 0;"
-          class="absolute w-half h-full select-none" alt="Картинка кросовка">
+          class="absolute w-half lg-w-full h-full select-none" alt="Картинка кросовка">
+
+        <div style="inset: 0; opacity: 50%;" class="absolute bg-foreground">
+
+        </div>
 
         <!-- Overlay with text -->
         <div class="relative h-full text-background container flex items-center select-none">
@@ -77,7 +81,7 @@
                 class="text-primary">beyond</span> your limits, <span class="text-primary">no</span> excuses</h1>
 
             <!-- TODO: шеврон вместо стрелки -->
-            <a href="" style="letter-spacing: 5%;" class="btn uppercase text-md font-medium">Preorder now -></a>
+            <a href="" style="letter-spacing: 5%;" class="btn uppercase text-md font-medium">Preorder now</a>
           </div>
         </div>
 
@@ -94,36 +98,36 @@
         </div>
 
         <!-- Grid категорий -->
-        <div class="grid grid-cols-6 gap-5">
+        <div class="grid grid-cols-6 xl-grid-4 lg-grid-2 sm-grid-1 gap-5">
 
           <div class="flex flex-col gap-2 cursor-pointer">
-            <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-              class="select-none rounded-md" alt="Картинка кросовка">
+            <img src="./assets/images/running.jpg" style="height: 300px;"
+              class="select-none rounded-md" alt="Категория: бег">
             <p style="letter-spacing: 5%;" class="text-md font-medium uppercase">Running</p>
           </div>
           <div class="flex flex-col gap-2 cursor-pointer">
-            <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-              class="select-none rounded-md" alt="Картинка кросовка">
+            <img src="./assets/images/cycling.jpg" style="height: 300px;"
+              class="select-none rounded-md" alt="Категория: велоспорт">
             <p style="letter-spacing: 5%;" class="text-md font-medium uppercase">Cycling</p>
           </div>
           <div class="flex flex-col gap-2 cursor-pointer">
-            <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-              class="select-none rounded-md" alt="Картинка кросовка">
+            <img src="./assets/images/gym.jpg" style="height: 300px;"
+              class="select-none rounded-md" alt="Категория: тренажёрный зал">
             <p style="letter-spacing: 5%;" class="text-md font-medium uppercase">Gym</p>
           </div>
           <div class="flex flex-col gap-2 cursor-pointer">
-            <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-              class="select-none rounded-md" alt="Картинка кросовка">
+            <img src="./assets/images/outdoor.jpg" style="height: 300px;"
+              class="select-none rounded-md" alt="Категория: активный отдых">
             <p style="letter-spacing: 5%;" class="text-md font-medium uppercase">Outdoor</p>
           </div>
           <div class="flex flex-col gap-2 cursor-pointer">
-            <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-              class="select-none rounded-md" alt="Картинка кросовка">
+            <img src="./assets/images/yoga.jpg" style="height: 300px;"
+              class="select-none rounded-md" alt="Категория: йога">
             <p style="letter-spacing: 5%;" class="text-md font-medium uppercase">Yoga</p>
           </div>
           <div class="flex flex-col gap-2 cursor-pointer">
-            <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-              class="select-none rounded-md" alt="Картинка кросовка">
+            <img src="./assets/images/sport-nutrition.jpg" style="height: 300px;"
+              class="select-none rounded-md" alt="Категория: спортивное питание">
             <p style="letter-spacing: 5%;" class="text-md font-medium uppercase">Sport nutrition</p>
           </div>
 
@@ -142,11 +146,11 @@
             <a href="" style="margin-bottom: 12px;" class="text-primary underline">View more</a>
           </div>
 
-          <div class="grid grid-cols-4 gap-5">
+          <div class="grid grid-cols-4 lg-grid-2 sm-grid-1 gap-5">
 
             <div class="flex flex-col gap-2 cursor-pointer">
-              <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-                class="select-none rounded-md" alt="Картинка кросовка">
+              <img src="./assets/images/air-force-1.jpg" style="height: 300px;"
+                class="select-none rounded-md" alt="Кроссовки Nike Air Force 1">
               <div class="flex flex-col gap-2">
                 <p style="letter-spacing: 15%;" class="text-sm text-neutral-dark font-medium">Nike 2026</p>
                 <p class="font-medium">Nike Air Force 1</p>
@@ -155,8 +159,8 @@
             </div>
 
             <div class="flex flex-col gap-2 cursor-pointer">
-              <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-                class="select-none rounded-md" alt="Картинка кросовка">
+              <img src="./assets/images/puma.jpg" style="height: 300px;"
+                class="select-none rounded-md" alt="Футболка Puma PWRMODE">
               <div class="flex flex-col gap-2">
                 <p style="letter-spacing: 15%;" class="text-sm text-neutral-dark font-medium">Puma 2026</p>
                 <p class="font-medium">Puma PWRMODE T-shirt</p>
@@ -165,18 +169,18 @@
             </div>
 
             <div class="flex flex-col gap-2 cursor-pointer">
-              <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-                class="select-none rounded-md" alt="Картинка кросовка">
+              <img src="./assets/images/adidas.jpg" style="height: 300px;"
+                class="select-none rounded-md" alt="Adidas 3-Stripes Originals">
               <div class="flex flex-col gap-2">
                 <p style="letter-spacing: 15%;" class="text-sm text-neutral-dark font-medium">Adidas 2026</p>
-                <p class="font-medium">Adida 3-stripes Men Originals</p>
+                <p class="font-medium">Adidas 3-stripes Men Originals</p>
                 <p class="text-md font-medium">$ 79</p>
               </div>
             </div>
 
             <div class="flex flex-col gap-2 cursor-pointer">
-              <img src="./assets/images/ryan-waring-164_6wVEHfI-unsplash.jpg" style="height: 300px;"
-                class="select-none rounded-md" alt="Картинка кросовка">
+              <img src="./assets/images/new-balance.jpg" style="height: 300px;"
+                class="select-none rounded-md" alt="Кроссовки New Balance 9060">
               <div class="flex flex-col gap-2">
                 <p style="letter-spacing: 15%;" class="text-sm text-neutral-dark font-medium">New Balance 2026</p>
                 <p class="font-medium">New Balance 9060 Sneakers</p>
@@ -190,8 +194,8 @@
     </section>
 
     <section id="reviews">
-      <div class="container">
-        <div class="reviews-grid">
+      <div style="margin-bottom: 128px;" class="container">
+        <div class="reviews-grid gap-5">
           <div class="reviews-grid-col--left">
 
             <!-- Heading and text -->
@@ -215,7 +219,7 @@
           <div class="reviews-grid-col--right">
 
             <!-- Review Cards -->
-            <div class="grid grid-cols-3 gap-5">
+            <div class="grid grid-cols-3 md-grid-2 sm-grid-1 gap-5">
 
               <div class="review-card flex flex-col gap-3">
                 <!-- Stars -->
@@ -284,10 +288,10 @@
     </section>
 
     <section id="footer">
-      <div style="padding-block: 40px;" class="relative footer bg-foreground">
+      <div style="padding-block: 40px;" class="relative bg-foreground">
 
         <div class="container">
-          <div style="min-height: 480px;" class="flex justify-between text-background">
+          <div style="min-height: 400px; margin-bottom: 40px;" class="flex justify-between text-background">
 
             <!-- Logo & text -->
             <div class="flex gap-2 flex-col">
@@ -299,8 +303,8 @@
             </div>
 
             <!-- Navigation -->
-            <div style="gap: 128px;" class="flex">
-              <ul class="flex flex-col gap-2">
+            <div style="gap: 128px; flex-wrap: wrap;" class="flex">
+              <ul style="flex-wrap: wrap;" class="flex flex-col gap-2">
                 <li>
                   <p class="text-md font-medium uppercase">Navigation</p>
                 </li>
