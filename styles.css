@@ -136,6 +136,10 @@ body {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .grid-cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -222,6 +226,10 @@ body {
 
 .text-primary {
   color: var(--color-primary);
+}
+
+.text-neutral {
+  color: var(--color-neutral);
 }
 
 .text-neutral-dark {
@@ -417,4 +425,26 @@ body {
   &:hover {
     color: var(--color-primary);
   }
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.reviews-grid-col--left {
+  grid-column: span 4;
+  height: 300px;
+}
+
+.reviews-grid-col--right {
+  grid-column: span 8;
+  height: 300px;
+}
+
+.review-card {
+  padding-inline: calc(var(--spacing) * 6);
+  padding-block: calc(var(--spacing) * 8);
+  border-radius: calc(var(--spacing) * 1.5);
+  outline: 1px solid var(--color-outline);
 }
